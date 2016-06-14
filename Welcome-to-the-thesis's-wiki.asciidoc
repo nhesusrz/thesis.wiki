@@ -1,7 +1,7 @@
 Hi!,
 
 thanks for visit my project's page. As you have read, this is the desktop application I made for my diploma thesis. 
-If you want read the final report of my thesis you can do by clicking on the following link: https://es.scribd.com/doc/257914389/Thesis-for-degree-in-Systems-Engineer-UNICEN-University[Extraction and Analysis System of Topics for Software History Reports]
+If you want read the final report of my thesis you can do by clicking on the following link: https://es.scribd.com/doc/257914389/Extraction-and-Analysis-System-of-Topics-for-Software-History-Reports[Extraction and Analysis System of Topics for Software History Reports]
 
 I want to improve this tool in the future. Therefore, if you have any new ideas or suggestions just contact me.
 
